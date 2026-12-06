@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f9f5ea">
 <title>WeChoose · Presentation</title>
-  <link rel="stylesheet" href="styles.css?v=43-presentation">
+  <link rel="stylesheet" href="styles.css?v=44-presentation">
 <script src="presentation.js?v=37-promotion-film" defer></script>
 </head>
 <body>
@@ -652,8 +652,8 @@
             <img src="assets/map-operator.webp" width="320" height="320" alt="">
             <div><h3>WeChoose</h3><p>Runs the game and funds discounts.</p></div>
           </section>
-          <div class="system-exchange system-store-flows" role="group" aria-label="The supermarket pays WeChoose a service fee on eligible sales. WeChoose helps the supermarket sell slow-moving products.">
-            <div class="system-flow flow-to-left"><span>Sales service fee</span><i aria-hidden="true"></i></div>
+          <div class="system-exchange system-store-flows" role="group" aria-label="WeChoose helps the supermarket sell designated slow-moving products and earns a service fee on those sales.">
+            <div class="system-flow flow-to-left"><span>Slow-stock sales fee</span><i aria-hidden="true"></i></div>
             <div class="system-flow system-value"><span>Help sell slow-moving stock</span><i aria-hidden="true"></i></div>
           </div>
           <section class="system-node system-store">
@@ -675,37 +675,21 @@
             </div>
             <button type="button" class="system-back" data-system-reveal="0"><span aria-hidden="true">← </span>Back to network</button>
           </div>
-          <h2 id="system-customer-title" data-system-reveal="0">Play together. <em>Save on the bundle.</em></h2>
+          <h2 id="system-customer-title" data-system-reveal="0">Give shoppers <em>a reason to visit.</em></h2>
         </header>
         <div class="partner-layout customer-layout">
           <figure class="customer-experience" data-system-reveal="1">
             <img src="assets/story-match.webp" width="750" height="500" alt="Two friends with a phone and a bag of popcorn in the snack aisle">
             <figcaption>
-              <h3>Two friends, one challenge</h3>
-              <p>Guess your friend’s pick and solve the Shelf Puzzle together.</p>
+              <h3>Reach potential new shoppers</h3>
+              <p>Creator posts introduce the supermarket to more people. The game gives friends a reason to come in together.</p>
             </figcaption>
           </figure>
-          <section class="customer-checkout" aria-labelledby="customer-checkout-title" data-system-reveal="2">
-            <header>
-              <h3 id="customer-checkout-title">Example checkout</h3>
-              <p>Popcorn + shortbread</p>
-            </header>
-            <dl class="customer-receipt">
-              <div><dt>Regular bundle price</dt><dd>¥33.80</dd></div>
-              <div><dt>Bundle with 58% earned discount</dt><dd>¥14.20</dd></div>
-              <div><dt>Pair fee to WeChoose</dt><dd>+¥2.00</dd></div>
-              <div class="customer-total"><dt>Total paid</dt><dd>¥16.20</dd></div>
-            </dl>
-            <p class="customer-saving"><strong>¥17.60 saved</strong> after the challenge fee</p>
-          </section>
-          <section class="customer-attribution" aria-labelledby="attribution-title" data-system-reveal="3">
-            <h3 id="attribution-title">Track visits from creator posts</h3>
-            <ol class="attribution-steps" role="list">
-              <li><strong>Tag each post</strong><span>Give each Xiaohongshu or Douyin creator a unique link or code.</span></li>
-              <li><strong>Ask why they came</strong><span>Did you visit the store specifically to play WeChoose?</span></li>
-              <li><strong>Match to paid pairs</strong><span>Count each confirmed visit once using the ¥2 fee and pair ID.</span></li>
-            </ol>
-            <p>Compare store entries on similar days to estimate added footfall. Linked receipts show what those pairs bought.</p>
+          <section class="customer-entry" aria-labelledby="customer-entry-title" data-system-reveal="2">
+            <h3 id="customer-entry-title">How many pairs came to play?</h3>
+            <p class="customer-entry-price"><strong>¥2</strong> challenge fee</p>
+            <p class="customer-entry-count"><strong>1 payment = 1 participating pair</strong></p>
+            <p>Count the fees paid to WeChoose to see how many pairs the game attracted.</p>
           </section>
         </div>
       </section>
@@ -731,7 +715,7 @@
           </figure>
           <section class="partner-terms" aria-labelledby="store-split-title">
             <div class="partner-terms-heading">
-              <div><h3 id="store-split-title">One pack sold</h3><p>¥11 shelf price − ¥1 game discount</p></div>
+              <div><h3 id="store-split-title">One pack of slow-moving stock</h3><p>¥11 shelf price − ¥1 game discount</p></div>
               <strong>¥10</strong>
             </div>
             <div class="partner-meter" style="--partner-share:85%" aria-hidden="true"></div>
@@ -739,7 +723,7 @@
               <div><dt>Supermarket · 85%</dt><dd>¥8.50</dd></div>
               <div><dt>WeChoose fee · 15%</dt><dd>¥1.50</dd></div>
             </dl>
-            <p class="partner-note">WeChoose covers the full ¥1 discount. The store receives ¥9.50 before stock cost. WeChoose keeps ¥0.50 after funding the discount.</p>
+            <p class="partner-note">The 15% fee applies to designated slow-moving stock. WeChoose covers the ¥1 discount, leaving the store ¥9.50 before stock cost and WeChoose ¥0.50.</p>
           </section>
         </div>
         <section class="store-recovery" aria-labelledby="store-recovery-title" data-system-reveal="2">
@@ -911,7 +895,7 @@
           <section class="business-option revenue-option" aria-labelledby="revenue-option-title">
             <h3 id="revenue-option-title">Revenue</h3>
             <strong>¥7,600</strong>
-            <p>Monthly example with both brand bookings. ¥3,600 before brand fees.</p>
+            <p>Base case with 600 paid pairs, one whole question and one product spot.</p>
             <button class="system-open" type="button" aria-label="View revenue breakdown" aria-controls="business-revenue-detail" aria-expanded="false" data-system-open hidden>
               <span aria-hidden="true">Details ↗</span>
             </button>
@@ -944,9 +928,8 @@
               <div class="footfall-chain">
                 <div class="footfall-step footfall-sample">
                   <h4>Observed · Shenzhen Olé</h4>
-                  <strong class="footfall-number">388<span> entries</span></strong>
-                  <div class="sample-intervals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-                  <p>80 min on a weekend afternoon<br>≈290 entries/hour</p>
+                  <strong class="footfall-number">≈291<span> visits/hour</span></strong>
+                  <p>Weekend afternoon sample</p>
                   <div class="footfall-links">
                     <a href="https://pdf.dfcfw.com/pdf/H3_AP202007281394714562_1.pdf#page=49" target="_blank" rel="noopener">Counts · p. 49 <span aria-hidden="true">↗</span></a>
                     <a href="https://pdf.dfcfw.com/pdf/H3_AP202007281394714562_1.pdf#page=41" target="_blank" rel="noopener">Method · p. 41 <span aria-hidden="true">↗</span></a>
@@ -954,19 +937,13 @@
                 </div>
                 <span class="footfall-arrow" aria-hidden="true">→</span>
                 <div class="footfall-step footfall-assumptions">
-                  <h4>Assumed · Wenzhou pilot</h4>
-                  <div class="footfall-equation">
-                    <div><strong>120–220</strong><span>entries/hour</span></div>
-                    <span class="footfall-times" aria-hidden="true">×</span>
-                    <div><strong>12</strong><span>hours/day</span></div>
-                    <span class="footfall-times" aria-hidden="true">×</span>
-                    <div><strong>30</strong><span>days</span></div>
-                  </div>
-                  <p>Lower average across opening hours</p>
+                  <h4>Estimated · Wenzhou pilot</h4>
+                  <strong class="footfall-number">43k–79k</strong>
+                  <p>Estimated visits per month</p>
                 </div>
                 <span class="footfall-arrow" aria-hidden="true">→</span>
                 <div class="footfall-step footfall-result">
-                  <h4>Estimate · Wenzhou Olé</h4>
+                  <h4>Base case · Wenzhou store</h4>
                   <strong class="footfall-number">≈60,000</strong>
                   <p>visits/month · rounded midpoint</p>
                   <div class="footfall-range" role="img" aria-label="Estimated range of about 43,000 to 79,000 visits per month">
@@ -978,7 +955,7 @@
               <figcaption>LeadLeo, 2020 · Shenzhen MixC World grocery-area sample. Wenzhou estimate pending the store’s own entry counts.</figcaption>
             </figure>
             <section class="monthly-volume" aria-labelledby="volume-title" data-system-reveal="2">
-              <h3 id="volume-title">Base month · from visits to paid pairs</h3>
+            <h3 id="volume-title">How many store visitors might pay to play?</h3>
               <div class="paid-rate-basis" role="group" aria-label="Retail references and the WeChoose paid-play assumption">
                 <div>
                   <strong>≈2.4%</strong>
@@ -1007,7 +984,7 @@
                   <dd><strong>¥1,200</strong><span>600 pairs × ¥2</span></dd>
                 </div>
               </dl>
-              <p class="volume-online-example">The examples count completions and participants. We model paid play at 2% as a cautious starting point for the pilot.</p>
+              <p class="volume-online-example">These two cases inform our 2% paid-play assumption for the pilot.</p>
             </section>
           </section>
           <section class="revenue-page receipts-page" id="monthly-receipts" aria-labelledby="receipts-title">
@@ -1023,7 +1000,7 @@
                     <dt>Challenge fees<span>600 paid pairs × ¥2 to WeChoose</span></dt><dd>¥1,200</dd>
                   </div>
                   <div>
-                    <dt>Sales service fees<span>¥16,000 in bundle payments after discounts × 15%</span></dt><dd>¥2,400</dd>
+                    <dt>Slow-stock sales service fee<span>¥16,000 net slow-stock sales × 15%</span></dt><dd>¥2,400</dd>
                   </div>
                   <div>
                     <dt>Whole-question sponsorship<span>One brand books the full question</span></dt><dd>¥2,500</dd>
@@ -1035,7 +1012,7 @@
                     <dt>Total with both bookings<span>¥4,000 in brand fees in the same month</span></dt><dd>¥7,600</dd>
                   </div>
                 </dl>
-                <p class="monthly-terms">Base month assumes about ¥26.67 in bundle payments per paid pair. Sales fees follow actual receipts.</p>
+                <p class="monthly-terms">Assumed net sales of designated slow-moving items · ¥26.67 per paid pair.</p>
               </section>
               <section class="monthly-scenarios" aria-labelledby="scenario-title">
                 <div>
@@ -1043,14 +1020,14 @@
                   <p>Play and sales fees plus brand bookings. One whole question and two spots across separate questions are available in the model.</p>
                 </div>
                 <dl>
-                  <div style="--revenue-share:22.02%">
-                    <dt>Low · 0.5%<span>150 pairs · 1 spot</span><span>¥900 play + sales · ¥1,500 brands</span></dt><dd>¥2,400</dd>
-                  </div>
                   <div class="monthly-base" style="--revenue-share:69.72%">
                     <dt>Base · 2%<span>600 pairs · 1 question + 1 spot</span><span>¥3,600 play + sales · ¥4,000 brands</span></dt><dd>¥7,600</dd>
                   </div>
                   <div style="--revenue-share:100%">
-                    <dt>High · 3%<span>900 pairs · 1 question + 2 spots</span><span>¥5,400 play + sales · ¥5,500 brands</span></dt><dd>¥10,900</dd>
+                    <dt>Optimistic · 3%<span>900 pairs · all 3 placements</span><span>¥5,400 play + sales · ¥5,500 brands</span></dt><dd>¥10,900</dd>
+                  </div>
+                  <div style="--revenue-share:22.02%">
+                    <dt>Pessimistic · 0.5%<span>150 pairs · 1 spot</span><span>¥900 play + sales · ¥1,500 brands</span></dt><dd>¥2,400</dd>
                   </div>
                 </dl>
               </section>
@@ -1085,9 +1062,9 @@
               </header>
               <dl class="monthly-lines monthly-costs">
                 <div><dt>Creator promotion<span>2 store-visit posts × ¥700</span></dt><dd>¥1,400</dd></div>
-                <div><dt>Game discounts paid by WeChoose<span>¥16,000 in bundle payments × (¥5 saved ÷ ¥41 paid)</span></dt><dd>About ¥1,951</dd></div>
+                <div><dt>Game discounts paid by WeChoose<span>Budget at ¥5 per ¥41 of designated slow-stock sales</span></dt><dd>About ¥1,951</dd></div>
               </dl>
-              <p class="monthly-funding"><a href="https://a.newrank.cn/trade/news/2561" target="_blank" rel="noopener">NewRank’s visit guide <span aria-hidden="true">↗</span></a> quotes ¥200–600 for creators with 10k–50k followers in cities like Wenzhou. We allow ¥600 plus ¥100 to film the game and add a tracked link.</p>
+              <p class="monthly-funding"><a href="https://a.newrank.cn/trade/news/2561" target="_blank" rel="noopener">NewRank’s visit guide <span aria-hidden="true">↗</span></a> quotes ¥200–600 for creators with 10k–50k followers in cities like Wenzhou. We allow ¥600 plus ¥100 for filming the gameplay.</p>
             </section>
             <section class="monthly-balances" aria-labelledby="balance-title" data-system-reveal="2">
               <h3 id="balance-title">Revenue less listed costs</h3>
@@ -1104,7 +1081,7 @@
             </section>
           </div>
           <aside class="monthly-sources monthly-budget-sources" id="budget-basis" aria-labelledby="budget-basis-title" data-system-reveal="3">
-            <h3 id="budget-basis-title" tabindex="-1">One order, one discount payer</h3>
+            <h3 id="budget-basis-title" tabindex="-1">Example · slow-stock subtotal</h3>
             <p class="monthly-subsidy-math">¥46 − ¥5 game discount = ¥41 paid</p>
             <div class="monthly-source-grid">
               <div>

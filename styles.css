@@ -684,24 +684,15 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
 
 .partner-layout { display: grid; grid-template-columns: minmax(0, .91fr) minmax(0, 1.09fr); gap: 2.7cqw; align-items: center; }
 .partner-layout h3 { font-size: 2.02cqw; line-height: 1.16; font-weight: var(--weight-emphasis); }
-.customer-layout { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); row-gap: 1.35cqw; }
-.customer-experience img { width: 100%; height: auto; aspect-ratio: 2.6; object-fit: cover; object-position: 50% 49%; border-radius: 1.65cqw; }
+.customer-layout { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); align-items: stretch; }
+.customer-experience img { width: 100%; height: auto; aspect-ratio: 1.95; object-fit: cover; object-position: 50% 49%; border-radius: 1.65cqw; }
 .customer-experience figcaption { margin-top: .9cqw; }
-.customer-experience p, .customer-checkout header p { margin-top: .28cqw; color: var(--body); font-size: max(13px, 1.34cqw); line-height: 1.35; font-weight: var(--weight-body); }
-.customer-checkout { min-width: 0; padding: 1.45cqw 1.75cqw; border: 1px solid var(--rule); border-radius: 1.55cqw; }
-.customer-receipt { margin: .93cqw 0 0; font-size: max(12px, 1.42cqw); line-height: 1.22; font-weight: var(--weight-emphasis); }
-.customer-receipt > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: .9cqw; padding: .62cqw 0; border-top: 1px solid var(--rule); }
-.customer-receipt dt { color: var(--body); }
-.customer-receipt dd { margin: 0; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.customer-total dt { color: var(--ink); font-weight: var(--weight-display); }
-.customer-total dd { color: var(--blue-ink); font-size: max(20px, 2.34cqw); font-weight: var(--weight-display); }
-.customer-saving { margin-top: .32cqw; padding: .57cqw .8cqw; border-radius: .66cqw; background: var(--sky-light); color: var(--blue-ink); font-size: max(12px, 1.23cqw); line-height: 1.28; font-weight: var(--weight-emphasis); }
-.customer-saving strong { font-size: 1.21em; font-weight: var(--weight-display); }
-.customer-attribution { grid-column: 1 / -1; align-self: start; padding: 1em 1.12em; border-top: 1px solid var(--rule); color: var(--body); font-size: max(12px, 1.16cqw); line-height: 1.32; }
-.customer-attribution h3 { color: var(--green-ink); font-size: 1.32em; }
-.attribution-steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85em; margin: .63em 0; padding: 0; }
-.attribution-steps li { padding: .67em .82em; border-radius: .65em; background: var(--sky-light); }
-.attribution-steps strong { display: block; color: var(--blue-ink); margin-bottom: .2em; font-weight: var(--weight-emphasis); }
+.customer-experience p, .customer-entry p { color: var(--body); font-size: max(13px, 1.34cqw); line-height: 1.35; font-weight: var(--weight-body); }
+.customer-experience p { margin-top: .28cqw; }
+.customer-entry { display: grid; align-content: center; gap: .8em; min-width: 0; padding: 1.5em; border: 1px solid #c5d8e5; border-radius: 1.65cqw; background: var(--sky-light); }
+.customer-entry .customer-entry-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: .6em; color: var(--blue-ink); font-weight: var(--weight-emphasis); }
+.customer-entry-price strong { font-size: max(44px, 5.8cqw); line-height: 1; font-weight: var(--weight-display); }
+.customer-entry .customer-entry-count { padding-block-start: .8em; border-top: 1px solid #c5d8e5; color: var(--blue-ink); font-size: max(15px, 1.62cqw); font-weight: var(--weight-display); }
 .store-puzzle-photo {
   display: grid;
   place-items: center;
@@ -987,11 +978,6 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
 .footfall-number { display: block; color: var(--blue-ink); font-size: max(23px, 3.5cqw); line-height: 1.06; font-weight: var(--weight-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .footfall-number span { font-size: .4em; }
 .footfall-result .footfall-number { color: var(--green-ink); }
-.sample-intervals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; max-width: 12cqw; height: max(4px, .38cqw); }
-.sample-intervals i { background: var(--blue-ink); border-radius: 999px; opacity: .65; }
-.footfall-equation { --number-size: max(17px, 2.26cqw); display: flex; justify-content: center; align-items: flex-start; gap: clamp(4px, .58cqw, 13px); margin-block: auto; text-align: center; }
-.footfall-equation strong { display: block; color: var(--blue-ink); font-size: var(--number-size); line-height: 1.13; font-weight: var(--weight-display); white-space: nowrap; }
-.footfall-times { display: grid; place-items: center; min-height: calc(1.13 * var(--number-size)); color: var(--blue-ink); font-size: calc(.72 * var(--number-size)); font-weight: var(--weight-display); }
 .footfall-range { display: flex; flex-direction: column; gap: .36cqw; margin-top: auto; padding-top: .65cqw; }
 .footfall-range-track { position: relative; height: max(4px, .5cqw); border-radius: 999px; background: var(--mint); }
 .footfall-range-track i { position: absolute; left: 46.67%; top: 50%; width: max(9px, .88cqw); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: var(--green-ink); }
@@ -1016,7 +1002,7 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
 .monthly-volumes .volume-entry { border-color: #cbdacf; background: var(--mint-light); }
 .volume-entry strong { color: var(--green-ink); }
 .monthly-volumes dd > span { display: block; margin-top: .21cqw; }
-:is(.footfall-step p, .footfall-equation div span, .footfall-range, .footfall-links, .footfall-figure figcaption, .monthly-volumes dd > span, .volume-online-example, .monthly-terms, .monthly-sources, .monthly-note) {
+:is(.footfall-step p, .footfall-range, .footfall-links, .footfall-figure figcaption, .monthly-volumes dd > span, .volume-online-example, .monthly-terms, .monthly-sources, .monthly-note) {
   color: var(--body);
   font-size: max(11px, 1.06cqw);
   line-height: 1.3;
@@ -1377,17 +1363,11 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
   .system-open span { right: 2.6cqw; bottom: 1.61cqw; font-size: max(11px, 3.2cqw); }
   .partner-layout { grid-template-columns: minmax(0, 1fr); gap: 4.3cqw; }
   .partner-layout h3 { font-size: 5cqw; }
-  .customer-experience img { aspect-ratio: 1.95; border-radius: 3.65cqw; }
+  .customer-experience img { border-radius: 3.65cqw; }
   .customer-experience figcaption { margin-top: 2.1cqw; }
-  .customer-experience p, .customer-checkout header p { margin-top: .63cqw; font-size: max(13px, 3.86cqw); }
-  .customer-checkout { padding: 3.95cqw; border-radius: 3.65cqw; }
-  .customer-receipt { margin-top: 2.35cqw; font-size: max(12px, 3.86cqw); }
-  .customer-receipt > div { gap: 2cqw; padding: 1.85cqw 0; }
-  .customer-total dd { font-size: max(22px, 6.55cqw); }
-  .customer-saving { margin-top: .9cqw; padding: 1.55cqw 2.65cqw; border-radius: 1.75cqw; font-size: max(12px, 3.6cqw); }
-  .customer-attribution { padding-inline: 0; font-size: max(13px, 3.6cqw); }
-  .customer-attribution h3 { font-size: 1.32em; }
-  .attribution-steps { grid-template-columns: minmax(0, 1fr); gap: .5em; }
+  .customer-experience p, .customer-entry p { font-size: max(13px, 3.86cqw); }
+  .customer-experience p { margin-top: .63cqw; }
+  .customer-entry { gap: .6em; padding: 4cqw; border-radius: 3.65cqw; }
   .store-puzzle-photo { height: 34cqw; padding: 3.1cqw 8cqw; border-radius: 3.65cqw; }
   .store-puzzle figcaption { margin-top: 2.1cqw; }
   .store-puzzle figcaption p { margin-top: .64cqw; font-size: max(13px, 3.86cqw); }
@@ -1448,8 +1428,6 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
   .footfall-step { gap: 1.75cqw; padding: 3.2cqw; border-radius: 3.2cqw; }
   .footfall-step h4 { font-size: max(13px, 3.8cqw); }
   .footfall-number { font-size: max(29px, 9.6cqw); }
-  .sample-intervals { max-width: 35cqw; }
-  .footfall-equation { --number-size: max(20px, 6.45cqw); gap: 2.25cqw; margin: 0; }
   .footfall-range { gap: 1.4cqw; padding-top: 1.65cqw; }
   .paid-rate-basis { grid-template-columns: minmax(0, 1fr); gap: 1.5cqw; margin-top: 2cqw; }
   .paid-rate-basis > div { grid-template-columns: minmax(50px, 13cqw) minmax(0, 1fr); gap: 1.5cqw; padding: 2cqw; border-radius: 2.15cqw; }
@@ -1463,7 +1441,7 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
   .monthly-volumes strong { font-size: max(25px, 7.35cqw); }
   .monthly-volumes dd > span { margin-top: .42cqw; }
   .monthly-source-grid { grid-template-columns: minmax(0, 1fr); gap: 1.6cqw; }
-  :is(.footfall-step p, .footfall-equation div span, .footfall-range, .footfall-links, .footfall-figure figcaption, .monthly-volumes dd > span, .volume-online-example, .monthly-terms, .monthly-sources, .monthly-note) { font-size: max(12px, 3.4cqw); }
+  :is(.footfall-step p, .footfall-range, .footfall-links, .footfall-figure figcaption, .monthly-volumes dd > span, .volume-online-example, .monthly-terms, .monthly-sources, .monthly-note) { font-size: max(12px, 3.4cqw); }
   .monthly-source-grid { margin-top: 1.7cqw; }
   .monthly-sources, .monthly-note { padding-top: 2.2cqw; }
   .monthly-terms, .monthly-note { margin-top: 2.15cqw; }
