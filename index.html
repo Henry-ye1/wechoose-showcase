@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f9f5ea">
 <title>WeChoose · Presentation</title>
-<link rel="stylesheet" href="styles.css?v=42-presentation">
+  <link rel="stylesheet" href="styles.css?v=43-presentation">
 <script src="presentation.js?v=37-promotion-film" defer></script>
 </head>
 <body>
@@ -29,8 +29,8 @@
       <a href="#savings" aria-label="Slide 13: Savings and dice">Savings</a>
       <a href="#system" aria-label="Slide 14: Service system">System</a>
       <a href="#business" aria-label="Slide 15: Monthly economics">Business</a>
-      <a href="#film" aria-label="Slide 16: Promotion video">Film</a>
-      <a href="#retailer" aria-label="Slide 17: Retailer feedback">Retailer feedback</a>
+      <a href="#retailer" aria-label="Slide 16: Retailer feedback">Retailer feedback</a>
+      <a href="#film" aria-label="Slide 17: Promotion video">Film</a>
       <a href="#closing" aria-label="Slide 18: Closing">Closing</a>
     </nav>
     <div class="actions">
@@ -86,12 +86,13 @@
       </header>
       <div class="research-grid enter">
         <section class="fieldwork" aria-labelledby="interviews">
-          <h3 id="interviews">Paired interviews</h3>
-          <div class="metrics">
-            <p><strong>3</strong><span>friend pairs</span></p>
-            <p><strong>6</strong><span>participants</span></p>
-          </div>
-          <p>We asked how friends browse together, what they show each other and how they decide what to buy.</p>
+          <h3 id="interviews">Fieldwork</h3>
+          <p>We observed how shoppers browse in stores and interviewed shoppers and staff.</p>
+          <dl class="fieldwork-sites">
+            <div><dt>Wenzhou MixC</dt><dd>3 friend pairs · 6 people</dd></div>
+            <div><dt>On campus</dt><dd>1 student</dd></div>
+            <div><dt>Shizu convenience store</dt><dd>Staff interview</dd></div>
+          </dl>
         </section>
         <section class="research-findings" aria-labelledby="early-findings">
           <figure class="research-process">
@@ -291,18 +292,17 @@
     <article class="slide chapter value" data-page="07">
       <div class="chapter-content">
         <header class="chapter-head enter">
-          <p class="eyebrow section-name"><span></span> Design question</p>
-          <h2 id="title-value">How might we help friends <em>play together while they shop?</em></h2>
+          <p class="eyebrow section-name"><span></span> Value proposition</p>
+          <h2 id="title-value">Make a grocery run <em>something to do together.</em></h2>
         </header>
         <section class="promise enter" aria-labelledby="promise-title">
           <div class="promise-lead">
-            <p class="eyebrow">Value proposition</p>
             <h3 id="promise-title">A supermarket game for two friends.</h3>
           </div>
           <ul class="promise-list" role="list">
             <li>Try a different kind of outing.</li>
             <li>Find out what your friend would pick.</li>
-            <li>Save on eligible items you choose to buy.</li>
+            <li>Earn savings on the game’s snack bundle.</li>
           </ul>
         </section>
       </div>
@@ -334,8 +334,8 @@
           <li>
             <img src="assets/ideation/basket.jpg" width="720" height="405" alt="Concept scene of groceries in the pair’s shared cart">
             <div>
-              <h3>Optional purchases</h3>
-              <p>A find can be fun on its own. Buying and rolling stay optional.</p>
+              <h3>One snack bundle</h3>
+              <p>The featured snacks form a bundle with one price and one discount.</p>
             </div>
           </li>
         </ul>
@@ -362,7 +362,7 @@
           </li>
           <li>
             <h3>Checkout</h3>
-            <p>Apply savings to the eligible products they keep.</p>
+            <p>Apply the earned discount to the full game bundle.</p>
           </li>
         </ul>
       </div>
@@ -385,7 +385,7 @@
                 <th scope="col">Pair &amp;<br>choose</th>
                 <th scope="col">Pick &amp;<br>guess</th>
                 <th scope="col">Shelf<br>puzzle</th>
-                <th scope="col">Review<br>basket</th>
+                <th scope="col">Review<br>bundle</th>
                 <th scope="col">Keep<br>or roll</th>
                 <th scope="col">Checkout</th>
               </tr>
@@ -396,29 +396,38 @@
                 <td>Pair with a code. Choose a zone and roles.</td>
                 <td>Pick, scan a guess and reveal together.</td>
                 <td>Combine clues and scan the item that fits both.</td>
-                <td>Check prices and remove items before confirming.</td>
+                <td>Review the full bundle and its price.</td>
                 <td>Keep the offer or stake some or all of it.</td>
-                <td>Pay for the items you keep and the ¥2 WeChoose fee.</td>
+                <td>Pay for the game bundle and the ¥2 WeChoose fee.</td>
               </tr>
               <tr>
                 <th scope="row">Touchpoints</th>
                 <td>Room code<br>Store map</td>
                 <td>Phone prompts<br>Products</td>
                 <td>Clue screens<br>Barcode</td>
-                <td>Basket screen<br>Prices</td>
+                <td>Bundle screen<br>Prices</td>
                 <td>Offer screen<br>Dice</td>
                 <td>Checkout code<br>Till</td>
               </tr>
               <tr>
                 <th scope="row">Feelings <small>Expected</small></th>
                 <td colspan="6" class="journey-feelings">
-                  <div class="journey-curve" aria-hidden="true">
-                    <i style="--height:59%"></i><i style="--height:36%"></i><i style="--height:21%"></i>
-                    <i style="--height:77%"></i><i style="--height:40%"></i><i style="--height:51%"></i>
+                  <div class="journey-curve">
+                    <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="journey-main-line" d="M83 62 C140 62 196 37 250 37 S363 22 417 22 S526 76 583 76 S702 46 750 46"/>
+                      <path class="journey-win-line" d="M750 46 C780 46 803 16.7 847 16.7"/>
+                      <path class="journey-keep-line" d="M750 46 C785 46 811 50 847 50"/>
+                      <path class="journey-miss-line" d="M750 46 C779 46 805 83.3 847 83.3"/>
+                    </svg>
+                    <ul class="journey-endings" aria-label="Possible feelings at checkout">
+                      <li class="journey-win"><strong>Roll &amp; win</strong> · Excited</li>
+                      <li class="journey-keep"><strong>Keep offer</strong> · Reassured</li>
+                      <li class="journey-miss"><strong>Roll &amp; miss</strong> · Disappointed</li>
+                    </ul>
                   </div>
                   <div class="journey-emotions">
                     <span>Curious</span><span>Surprised</span><span>In sync</span>
-                    <span>Deciding</span><span>Anticipating</span><span>Settled</span>
+                    <span>Deciding</span><span>Anticipating</span>
                   </div>
                 </td>
               </tr>
@@ -449,7 +458,7 @@
             <img src="assets/story-match.webp" width="750" height="500" alt="Lin and her friend share a happy reaction to a matching popcorn guess">
             <div>
               <h3>Guess her pick</h3>
-              <p>Her friend guesses popcorn. They reveal the match together.</p>
+              <p>Lin secretly picks popcorn on her phone. Her friend finds and scans a bag at the shelf. They meet to reveal the match.</p>
             </div>
           </li>
           <li>
@@ -470,7 +479,7 @@
             <img src="assets/story-checkout.webp" width="750" height="500" alt="The two friends check out with the popcorn and shortbread">
             <div>
               <h3>Check out</h3>
-              <p>They pay the final price for their snacks and the ¥2 fee for the pair.</p>
+              <p>They pay the final bundle price plus the ¥2 fee for the pair.</p>
             </div>
           </li>
         </ol>
@@ -572,7 +581,7 @@
             </section>
             <section class="offer-compare" aria-labelledby="demo-basket-title">
               <div class="offer-basket">
-                <div><p class="eyebrow">Demo basket</p><h3 id="demo-basket-title">Popcorn + shortbread</h3></div>
+                <div><p class="eyebrow">Demo bundle</p><h3 id="demo-basket-title">Popcorn + shortbread</h3></div>
                 <p class="basket-original"><strong>¥33.80</strong><span>Before discount</span></p>
               </div>
               <table class="offer-table" aria-label="Three checkout outcomes for the demo basket">
@@ -597,7 +606,7 @@
                   </tr>
                 </tbody>
               </table>
-              <p class="offer-note">Eligible items only · ¥2 per pair goes to WeChoose</p>
+              <p class="offer-note">Discount applies to the full bundle · ¥2 per pair goes to WeChoose</p>
             </section>
           </div>
         </div>
@@ -655,14 +664,6 @@
             </button>
           </section>
         </div>
-        <div class="system-promotion">
-          <div>
-            <p class="eyebrow">WeChoose marketing costs</p>
-            <p>Influencer store visits and shopper check-ins</p>
-          </div>
-          <span aria-hidden="true">→</span>
-          <strong>Bring new shoppers into the store</strong>
-        </div>
       </div>
       <section class="chapter-content system-view system-detail" id="system-customer-detail" aria-labelledby="system-customer-title" hidden>
         <div class="system-surface" aria-hidden="true"></div>
@@ -674,14 +675,14 @@
             </div>
             <button type="button" class="system-back" data-system-reveal="0"><span aria-hidden="true">← </span>Back to network</button>
           </div>
-          <h2 id="system-customer-title" data-system-reveal="0">Play together. <em>Save on your picks.</em></h2>
+          <h2 id="system-customer-title" data-system-reveal="0">Play together. <em>Save on the bundle.</em></h2>
         </header>
         <div class="partner-layout customer-layout">
           <figure class="customer-experience" data-system-reveal="1">
             <img src="assets/story-match.webp" width="750" height="500" alt="Two friends with a phone and a bag of popcorn in the snack aisle">
             <figcaption>
               <h3>Two friends, one challenge</h3>
-              <p>Guess your friend’s pick, solve the Shelf Puzzle together, and choose what to take home.</p>
+              <p>Guess your friend’s pick and solve the Shelf Puzzle together.</p>
             </figcaption>
           </figure>
           <section class="customer-checkout" aria-labelledby="customer-checkout-title" data-system-reveal="2">
@@ -690,12 +691,21 @@
               <p>Popcorn + shortbread</p>
             </header>
             <dl class="customer-receipt">
-              <div><dt>Regular item price</dt><dd>¥33.80</dd></div>
-              <div><dt>Items with 58% earned discount</dt><dd>¥14.20</dd></div>
-              <div><dt>Challenge fee for the pair</dt><dd>+¥2.00</dd></div>
+              <div><dt>Regular bundle price</dt><dd>¥33.80</dd></div>
+              <div><dt>Bundle with 58% earned discount</dt><dd>¥14.20</dd></div>
+              <div><dt>Pair fee to WeChoose</dt><dd>+¥2.00</dd></div>
               <div class="customer-total"><dt>Total paid</dt><dd>¥16.20</dd></div>
             </dl>
             <p class="customer-saving"><strong>¥17.60 saved</strong> after the challenge fee</p>
+          </section>
+          <section class="customer-attribution" aria-labelledby="attribution-title" data-system-reveal="3">
+            <h3 id="attribution-title">Track visits from creator posts</h3>
+            <ol class="attribution-steps" role="list">
+              <li><strong>Tag each post</strong><span>Give each Xiaohongshu or Douyin creator a unique link or code.</span></li>
+              <li><strong>Ask why they came</strong><span>Did you visit the store specifically to play WeChoose?</span></li>
+              <li><strong>Match to paid pairs</strong><span>Count each confirmed visit once using the ¥2 fee and pair ID.</span></li>
+            </ol>
+            <p>Compare store entries on similar days to estimate added footfall. Linked receipts show what those pairs bought.</p>
           </section>
         </div>
       </section>
@@ -716,7 +726,7 @@
             <div class="store-puzzle-photo"><img src="assets/shelf-puzzle-shortbread.webp" width="432" height="164" alt="A pack of shortbread cookies"></div>
             <figcaption>
               <h3>Shelf Puzzle</h3>
-              <p>WeChoose builds a puzzle around a slow-moving snack already on the shelf. Friends solve two clues and decide whether to buy.</p>
+              <p>WeChoose builds a puzzle around a slow-moving snack on the shelf and includes it in the game bundle.</p>
             </figcaption>
           </figure>
           <section class="partner-terms" aria-labelledby="store-split-title">
@@ -735,16 +745,16 @@
         <section class="store-recovery" aria-labelledby="store-recovery-title" data-system-reveal="2">
           <div class="store-recovery-head">
             <h3 id="store-recovery-title">Cash recovered per pack</h3>
-            <p>Illustrative comparison for the same stock sold.</p>
+            <p>Example for the same pack, before stock cost.</p>
           </div>
           <dl>
-            <div><dt>Clearance assumption</dt><dd>¥5.00</dd></div>
+            <div><dt>Clearance outlet · assumed</dt><dd>¥5.00</dd></div>
             <div><dt>With WeChoose</dt><dd>¥9.50</dd></div>
             <div class="store-recovery-gain"><dt>Extra cash recovered</dt><dd>+¥4.50</dd></div>
           </dl>
         </section>
         <aside class="store-reference" aria-label="Retail reference" data-system-reveal="3">
-          <p>In 2025, six Nature’s Emporium stores sold <strong>about 40%</strong> of the surplus groceries they listed on Flashfood, measured by listed value.</p>
+          <p>The store can pay the sales fee and still recover <strong>¥4.50 more</strong> in this example. In 2025, six Nature’s Emporium stores sold about 40% of the surplus groceries they listed on Flashfood by listed value.</p>
           <a href="https://hub.flashfood.com/case-study_natures-emporium" target="_blank" rel="noopener">Flashfood case study <span aria-hidden="true">↗</span></a>
         </aside>
       </section>
@@ -863,9 +873,9 @@
               <div><strong>At launch</strong><p>Set up the question and product options. Prepare shelf tags if used.</p></div>
               <div><strong>During the pilot</strong><p>Check the placement and prepare the brand’s results.</p></div>
             </div>
-            <p class="brand-fee"><strong>Both fees go to WeChoose.</strong> The whole question and the single option can be booked on different questions in the same month.</p>
+            <p class="brand-fee"><strong>Both fees go to WeChoose.</strong> Book one product with a shelf tag, or all five options with a themed display. The same month can include bookings on different questions.</p>
             <section class="brand-references" aria-labelledby="brand-references-title">
-              <h4 id="brand-references-title">Public references</h4>
+              <h4 id="brand-references-title">What informs the pilot quotes</h4>
               <div class="brand-reference-grid">
                 <div>
                   <a href="https://hwggh.com/dt/ggh_cs1.html" target="_blank" rel="noopener">Checkout display rate card <span aria-hidden="true">↗</span></a>
@@ -873,7 +883,7 @@
                   <p>Tier 2 cities · Multi-unit orders</p>
                 </div>
                 <div>
-                  <a href="https://static.cninfo.com.cn/finalpage/2020-07-21/1208051937.PDF" target="_blank" rel="noopener">Ganyuan Foods 2020 prospectus <span aria-hidden="true">↗</span></a>
+                  <a href="https://static.cninfo.com.cn/finalpage/2020-07-21/1208051937.PDF#page=137" target="_blank" rel="noopener">Ganyuan Foods prospectus · p. 137 <span aria-hidden="true">↗</span></a>
                   <p>Shelf-end display subsidies · Duration unspecified</p>
                   <dl class="brand-endcap-ranges">
                     <div><dt>Large supermarkets</dt><dd>¥500–1,500</dd></div>
@@ -881,6 +891,7 @@
                   </dl>
                 </div>
               </div>
+              <p class="brand-quote-basis">Endcap subsidies show what brands have paid for prominent shelf positions. We use those price bands to propose two rates for the in-game and shelf placements.</p>
             </section>
           </section>
         </div>
@@ -907,8 +918,8 @@
           </section>
           <section class="business-option" aria-labelledby="budget-option-title">
             <h3 id="budget-option-title">Costs &amp; budget</h3>
-            <strong><small>About</small> ¥3,500</strong>
-            <p>Influencer visits, shopper check-ins and WeChoose-funded game discounts.</p>
+            <strong><small>About</small> ¥3,350</strong>
+            <p>Two creator posts and WeChoose-funded game discounts.</p>
             <button class="system-open" type="button" aria-label="View costs and budget" aria-controls="business-budget-detail" aria-expanded="false" data-system-open hidden>
               <span aria-hidden="true">Details ↗</span>
             </button>
@@ -946,9 +957,9 @@
                   <h4>Assumed · Wenzhou pilot</h4>
                   <div class="footfall-equation">
                     <div><strong>120–220</strong><span>entries/hour</span></div>
-                    <span aria-hidden="true">×</span>
+                    <span class="footfall-times" aria-hidden="true">×</span>
                     <div><strong>12</strong><span>hours/day</span></div>
-                    <span aria-hidden="true">×</span>
+                    <span class="footfall-times" aria-hidden="true">×</span>
                     <div><strong>30</strong><span>days</span></div>
                   </div>
                   <p>Lower average across opening hours</p>
@@ -971,11 +982,11 @@
               <div class="paid-rate-basis" role="group" aria-label="Retail references and the WeChoose paid-play assumption">
                 <div>
                   <strong>≈2.4%</strong>
-                  <p>Mall maze completions<a href="https://icsc.secure-platform.com/a/gallery/rounds/20/details/3744" target="_blank" rel="noopener">ICSC · ≈3,000 / 122,535 visits <span aria-hidden="true">↗</span></a></p>
+                  <p>Spend-to-enter maze completions<a href="https://icsc.secure-platform.com/a/gallery/rounds/20/details/3744" target="_blank" rel="noopener">City Centre Me’aisem · ≈3,000 / 122,535 <span aria-hidden="true">↗</span></a></p>
                 </div>
                 <div>
                   <strong>≈5%</strong>
-                  <p>Mall anniversary participants<a href="https://biz.ifeng.com/c/81RniOhvKiJ" target="_blank" rel="noopener">MixC · 10,088 / 200,000+ visits <span aria-hidden="true">↗</span></a></p>
+                  <p>Mall anniversary participants<a href="https://biz.ifeng.com/c/81RniOhvKiJ" target="_blank" rel="noopener">Shijiazhuang MixC · 10,088 / 200,000+ <span aria-hidden="true">↗</span></a></p>
                 </div>
                 <div class="paid-rate-trial">
                   <strong>2%</strong>
@@ -996,7 +1007,7 @@
                   <dd><strong>¥1,200</strong><span>600 pairs × ¥2</span></dd>
                 </div>
               </dl>
-              <p class="volume-online-example"><strong>Track new visits.</strong> Link influencer posts and shopper shares to checkout. Compare visits with a typical period.</p>
+              <p class="volume-online-example">The examples count completions and participants. We model paid play at 2% as a cautious starting point for the pilot.</p>
             </section>
           </section>
           <section class="revenue-page receipts-page" id="monthly-receipts" aria-labelledby="receipts-title">
@@ -1012,7 +1023,7 @@
                     <dt>Challenge fees<span>600 paid pairs × ¥2 to WeChoose</span></dt><dd>¥1,200</dd>
                   </div>
                   <div>
-                    <dt>Sales service fees<span>¥16,000 in eligible payments after discounts × 15%</span></dt><dd>¥2,400</dd>
+                    <dt>Sales service fees<span>¥16,000 in bundle payments after discounts × 15%</span></dt><dd>¥2,400</dd>
                   </div>
                   <div>
                     <dt>Whole-question sponsorship<span>One brand books the full question</span></dt><dd>¥2,500</dd>
@@ -1024,22 +1035,22 @@
                     <dt>Total with both bookings<span>¥4,000 in brand fees in the same month</span></dt><dd>¥7,600</dd>
                   </div>
                 </dl>
-                <p class="monthly-terms">Both bookings are assumed. Actual sales fees follow eligible payments on receipts.</p>
+                <p class="monthly-terms">Base month assumes about ¥26.67 in bundle payments per paid pair. Sales fees follow actual receipts.</p>
               </section>
               <section class="monthly-scenarios" aria-labelledby="scenario-title">
                 <div>
                   <h3 id="scenario-title">Monthly revenue scenarios</h3>
-                  <p>Before brand bookings, at the same average eligible spend per paid pair.</p>
+                  <p>Play and sales fees plus brand bookings. One whole question and two spots across separate questions are available in the model.</p>
                 </div>
                 <dl>
-                  <div style="--revenue-share:16.67%">
-                    <dt>Low · 0.5%<span>150 paid pairs</span></dt><dd>¥900</dd>
+                  <div style="--revenue-share:22.02%">
+                    <dt>Low · 0.5%<span>150 pairs · 1 spot</span><span>¥900 play + sales · ¥1,500 brands</span></dt><dd>¥2,400</dd>
                   </div>
-                  <div class="monthly-base" style="--revenue-share:66.67%">
-                    <dt>Base · 2%<span>600 paid pairs</span></dt><dd>¥3,600</dd>
+                  <div class="monthly-base" style="--revenue-share:69.72%">
+                    <dt>Base · 2%<span>600 pairs · 1 question + 1 spot</span><span>¥3,600 play + sales · ¥4,000 brands</span></dt><dd>¥7,600</dd>
                   </div>
                   <div style="--revenue-share:100%">
-                    <dt>High · 3%<span>900 paid pairs</span></dt><dd>¥5,400</dd>
+                    <dt>High · 3%<span>900 pairs · 1 question + 2 spots</span><span>¥5,400 play + sales · ¥5,500 brands</span></dt><dd>¥10,900</dd>
                   </div>
                 </dl>
               </section>
@@ -1069,23 +1080,23 @@
           <div class="business-ledger budget-content">
             <section class="monthly-budget" aria-labelledby="cost-title" data-system-reveal="1">
               <header class="monthly-card-head">
-                <h3 id="cost-title">Monthly costs · about ¥3,500</h3>
+                <h3 id="cost-title">Monthly costs · about ¥3,351</h3>
                 <button type="button" class="detail-scroll-button" aria-controls="budget-basis" data-detail-jump>Order example <span aria-hidden="true">↓</span></button>
               </header>
               <dl class="monthly-lines monthly-costs">
-                <div><dt>Promotion<span>2 influencer visit posts × ¥700. 25 Xiaohongshu or Douyin check-in vouchers × ¥5.</span></dt><dd>¥1,525</dd></div>
-                <div><dt>Game discounts paid by WeChoose<span>¥16,000 in eligible payments × (¥5 savings ÷ ¥41 paid)</span></dt><dd>About ¥1,951</dd></div>
+                <div><dt>Creator promotion<span>2 store-visit posts × ¥700</span></dt><dd>¥1,400</dd></div>
+                <div><dt>Game discounts paid by WeChoose<span>¥16,000 in bundle payments × (¥5 saved ÷ ¥41 paid)</span></dt><dd>About ¥1,951</dd></div>
               </dl>
-              <p class="monthly-funding">The supermarket provides space for the game. WeChoose reimburses the full game discount shown on each eligible receipt.</p>
+              <p class="monthly-funding"><a href="https://a.newrank.cn/trade/news/2561" target="_blank" rel="noopener">NewRank’s visit guide <span aria-hidden="true">↗</span></a> quotes ¥200–600 for creators with 10k–50k followers in cities like Wenzhou. We allow ¥600 plus ¥100 to film the game and add a tracked link.</p>
             </section>
             <section class="monthly-balances" aria-labelledby="balance-title" data-system-reveal="2">
               <h3 id="balance-title">Revenue less listed costs</h3>
               <dl class="monthly-lines">
                 <div>
-                  <dt>Before any brand booking<span>¥3,600 revenue − ¥3,476 in listed costs</span></dt><dd>≈¥124</dd>
+                  <dt>Before any brand booking<span>¥3,600 revenue − ¥3,351 in listed costs</span></dt><dd>≈¥249</dd>
                 </div>
                 <div>
-                  <dt>With both brand bookings<span>¥7,600 revenue − ¥3,476 in listed costs</span></dt><dd>≈¥4,124</dd>
+                  <dt>With both brand bookings<span>¥7,600 revenue − ¥3,351 in listed costs</span></dt><dd>≈¥4,249</dd>
                 </div>
               </dl>
               <p class="monthly-funding"><strong>Fund the offer before play.</strong> Cap regular discounts at ¥8 per pair and keep each discount within that order’s sales fee.</p>
@@ -1102,8 +1113,6 @@
               </div>
               <div>
                 <p><strong>WeChoose.</strong> 15% of ¥41 minus the ¥5 discount leaves ¥1.15 from the sale. The ¥2 pair fee is separate.</p>
-                <p>Use the full basket to measure the value of verified new visits.</p>
-                <a href="https://static.cninfo.com.cn/finalpage/2026-05-01/1225273502.PDF#page=28" target="_blank" rel="noopener">Yonghui · ¥86 basket reference <span aria-hidden="true">↗</span></a>
               </div>
             </div>
           </aside>
@@ -1112,8 +1121,35 @@
     </article>
   </section>
 
+  <section class="stage" id="retailer" aria-labelledby="title-retailer">
+    <article class="slide chapter retailer-feedback" data-page="16">
+      <div class="chapter-content">
+        <header class="chapter-head enter">
+          <p class="eyebrow section-name"><span></span> Retailer feedback</p>
+          <h2 id="title-retailer">Open to a <em>small trial.</em></h2>
+          <p class="retailer-lead">A supermarket manager in Serbia reviewed our concept film and would consider a one- or two-day trial in the snack aisle.</p>
+        </header>
+        <div class="retailer-review enter">
+          <section class="retailer-copy" aria-labelledby="retailer-priorities-heading">
+            <h3 id="retailer-priorities-heading">What we’d test in the aisle</h3>
+            <ul class="retailer-priorities">
+              <li><strong>Simpler steps</strong><span>Guide pairs from one start code to one code at checkout.</span></li>
+              <li><strong>Clear offer rules</strong><span>Show the bundle price, the fee and what the discount covers.</span></li>
+              <li><strong>Easy to find help</strong><span>Place signs at the shelf and give store staff a short guide.</span></li>
+            </ul>
+          </section>
+          <figure class="retailer-evidence">
+            <img src="assets/retailer-feedback-excerpt.png" width="749" height="350" alt="The manager’s WeChat reply considers a short trial, subject to staffing, equipment, redemption and store circulation.">
+            <figcaption>Excerpt from the original reply</figcaption>
+          </figure>
+        </div>
+        <p class="retailer-measures enter"><strong>Trial measures</strong> Game starts, paid pairs, bundle purchases, code redemption and aisle flow.</p>
+      </div>
+    </article>
+  </section>
+
   <section class="stage" id="film" aria-labelledby="title-film">
-    <article class="slide chapter promotion-film" data-page="16">
+    <article class="slide chapter promotion-film" data-page="17">
       <div class="chapter-content">
         <header class="chapter-head promotion-head enter">
           <div>
@@ -1134,32 +1170,6 @@
             <span class="promotion-print-label"><span class="promotion-play-icon" aria-hidden="true"></span> Watch online</span>
           </a>
         </figure>
-      </div>
-    </article>
-  </section>
-
-  <section class="stage" id="retailer" aria-labelledby="title-retailer">
-    <article class="slide chapter retailer-feedback" data-page="17">
-      <div class="chapter-content">
-        <header class="chapter-head enter">
-          <p class="eyebrow section-name"><span></span> Retailer feedback</p>
-          <h2 id="title-retailer">Open to a <em>small trial.</em></h2>
-          <p class="retailer-lead">A supermarket manager in Serbia reviewed our concept film and would consider a one- or two-day trial in the snack aisle.</p>
-        </header>
-        <div class="retailer-review enter">
-          <section class="retailer-copy" aria-labelledby="retailer-priorities-heading">
-            <h3 id="retailer-priorities-heading">What the store would need</h3>
-            <ul class="retailer-priorities">
-              <li>Fewer steps for shoppers</li>
-              <li>Clear discount and free-item rules</li>
-              <li>Visible signs and staff guidance</li>
-            </ul>
-          </section>
-          <figure class="retailer-evidence">
-            <img src="assets/retailer-feedback-excerpt.png" width="749" height="350" alt="The manager’s WeChat reply considers a short trial, subject to staffing, equipment, redemption and store circulation.">
-            <figcaption>Excerpt from the original reply</figcaption>
-          </figure>
-        </div>
       </div>
     </article>
   </section>
