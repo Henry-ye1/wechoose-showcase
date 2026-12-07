@@ -982,6 +982,10 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
 .revenue-page-head .detail-scroll-button { flex: none; }
 .monthly-card-head { display: flex; align-items: center; justify-content: space-between; gap: 1.1cqw; }
 .monthly-card-head .detail-scroll-button { padding-block: .25cqw; white-space: nowrap; }
+.creator-promotion-title { display: flex; align-items: center; flex-wrap: wrap; gap: .65cqw; }
+.promotion-platforms { display: flex; align-items: center; gap: max(6px, .5cqw); margin: 0; padding: 0; list-style: none; }
+.promotion-platforms li { display: flex; }
+.promotion-platforms img { width: max(25px, 2.35cqw); height: max(25px, 2.35cqw); max-width: none; object-fit: contain; border-radius: 22%; }
 .footfall-figure h3, .monthly-volume h3, .monthly-sources h3 { font-size: max(15px, 1.67cqw); line-height: 1.18; font-weight: var(--weight-display); }
 .footfall-chain { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.14fr) auto minmax(0, 1fr); align-items: stretch; gap: .72cqw; margin-block: .65cqw .5cqw; }
 .footfall-arrow { align-self: center; color: var(--blue-ink); font-size: max(18px, 2.05cqw); }
@@ -1571,6 +1575,7 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
   .monthly-lines > div { padding-block: .2cqw; }
   .monthly-lines span { display: inline; margin-left: .48em; font-size: max(11px, .99cqw); }
   .monthly-lines dd { font-size: 1.4cqw; }
+  .promotion-platforms img { width: 25px; height: 25px; }
   .monthly-balances dd { font-size: 1.86cqw; }
   .monthly-terms { margin-top: .32cqw; }
   :is(.monthly-terms, .monthly-sources, .monthly-note, .monthly-funding) { font-size: max(12px, 1.05cqw); }
