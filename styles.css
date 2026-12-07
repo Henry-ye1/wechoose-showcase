@@ -1581,6 +1581,7 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
   :is(.monthly-terms, .monthly-sources, .monthly-note, .monthly-funding) { font-size: max(12px, 1.05cqw); }
   .monthly-scenarios dl { gap: .37cqw; margin-top: .34cqw; }
   .monthly-scenarios dl > div { padding: .27cqw .55cqw; }
+  .monthly-scenarios dl > div::after { display: none; }
   .monthly-scenarios dt > span:first-of-type { display: inline; margin-left: .48em; }
   .monthly-sources { padding-top: .35cqw; }
   .monthly-source-grid { gap: .8cqw; margin-top: .24cqw; }
