@@ -143,11 +143,12 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
 .retailer-feedback .chapter-content { justify-content: center; gap: 1.15cqw; padding-block: 3.2cqw; }
 .retailer-feedback .chapter-head h2 { font-size: 4.05cqw; margin-top: .35cqw; }
 .retailer-feedback .retailer-lead { margin-top: .45cqw; font-size: 1.32cqw; line-height: 1.32; }
-.retailer-feedback .retailer-review { gap: 2.2cqw; align-items: start; }
-.retailer-feedback .retailer-copy h3 { margin-top: .55cqw; font-size: 1.55cqw; }
-.retailer-feedback .retailer-priorities { margin-top: .25cqw; font-size: 1.28cqw; line-height: 1.28; }
-.retailer-feedback .retailer-priorities li { padding-block: .16cqw; }
-.retailer-feedback .retailer-follow { margin-top: .35cqw; font-size: 1.22cqw; }
+.retailer-feedback .retailer-review { gap: 2.4cqw; align-items: stretch; }
+.retailer-feedback .retailer-copy { display: flex; flex-direction: column; }
+.retailer-feedback .retailer-copy h3 { margin-top: .1cqw; font-size: 1.7cqw; }
+.retailer-feedback .retailer-priorities { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; margin-top: .15cqw; font-size: 1.42cqw; line-height: 1.32; }
+.retailer-feedback .retailer-priorities li { padding-block: 0; }
+.retailer-feedback .retailer-follow { margin-top: .2cqw; font-size: 1.32cqw; line-height: 1.35; }
 .retailer-feedback .retailer-evidence { padding: .6cqw; }
 .retailer-feedback .retailer-store { width: 100%; height: 12.2cqw; object-fit: cover; object-position: center 42%; }
 .retailer-feedback .retailer-evidence img + img { margin-top: .4cqw; }
@@ -1206,6 +1207,12 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
   .retailer-priorities { margin-top: 1cqw; padding-left: 5cqw; font-size: max(13px, 3.9cqw); }
   .retailer-priorities li { padding-block: 1.1cqw; }
   .retailer-follow { margin-top: 2.2cqw; font-size: max(13px, 3.6cqw); }
+  .retailer-feedback .retailer-copy { display: block; }
+  .retailer-feedback .retailer-copy h3 { margin-top: 3.2cqw; font-size: max(17px, 4.7cqw); }
+  .retailer-feedback .retailer-priorities { display: block; flex: none; margin-top: 1cqw; font-size: max(13px, 3.9cqw); line-height: 1.4; }
+  .retailer-feedback .retailer-priorities li { padding-block: 1.1cqw; }
+  .retailer-feedback .retailer-follow { margin-top: 2.2cqw; font-size: max(13px, 3.6cqw); }
+  .retailer-feedback .retailer-store { height: auto; }
   .retailer-evidence { padding: 2.4cqw; border-radius: 3.9cqw; }
   .retailer-evidence img { border-radius: 2.5cqw; }
   .retailer-evidence figcaption { margin-top: 1.7cqw; font-size: max(11px, 3.2cqw); }
