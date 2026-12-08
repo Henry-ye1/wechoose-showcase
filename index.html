@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f9f5ea">
 <title>WeChoose · Presentation</title>
-  <link rel="stylesheet" href="styles.css?v=47-game-budget">
+  <link rel="stylesheet" href="styles.css?v=51-signage">
 <script src="presentation.js?v=47-game-budget" defer></script>
+<script src="signage.js?v=51" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#cover">Skip to slides</a>
@@ -29,9 +30,11 @@
       <a href="#savings" aria-label="Slide 13: Savings and dice">Savings</a>
       <a href="#system" aria-label="Slide 14: Service system">System</a>
       <a href="#business" aria-label="Slide 15: Monthly economics">Business</a>
-      <a href="#retailer" aria-label="Slide 16: Retailer feedback">Retailer feedback</a>
-      <a href="#film" aria-label="Slide 17: Promotion video">Film</a>
-      <a href="#closing" aria-label="Slide 18: Closing">Closing</a>
+      <a href="#revenue-pies" aria-label="Slide 16: Revenue pies">Revenue pies</a>
+      <a href="#retailer" aria-label="Slide 17: Retailer feedback">Retailer feedback</a>
+      <a href="#signage" aria-label="Slide 18: In-store signage">Signage</a>
+      <a href="#film" aria-label="Slide 19: Promotion video">Film</a>
+      <a href="#closing" aria-label="Slide 20: Closing">Closing</a>
     </nav>
     <div class="actions">
       <button id="fullscreen" type="button" aria-label="Enter full screen" title="Full screen">
@@ -1050,8 +1053,8 @@
                 <p class="monthly-terms">Service fee: designated slow stock only. Other basket sales belong to the store.</p>
               </section>
               <section class="monthly-scenarios" aria-labelledby="scenario-title">
-                <div><h3 id="scenario-title">Participation &amp; brand bookings</h3><p>Service fees scale from the ¥1,135 base. All scenarios are planning estimates.</p></div>
-                <dl><div style="--revenue-share:17.12%"><dt>0.5% · 150 pairs<span>1 spot · ¥1,500 brand fees</span></dt><dd>¥2,084</dd></div><div style="--revenue-share:21.92%"><dt>1% · 300 pairs<span>1 spot · ¥1,500 brand fees</span></dt><dd>¥2,668</dd></div><div class="monthly-base" style="--revenue-share:80.81%"><dt>2% · 600 pairs<span>1 question + 2 spots · ¥7,500 brand fees</span></dt><dd>¥9,835</dd></div><div style="--revenue-share:90.41%"><dt>3% · 900 pairs<span>1 question + 2 spots · ¥7,500 brand fees</span></dt><dd>¥11,003</dd></div><div style="--revenue-share:100.00%"><dt>4% · 1,200 pairs<span>1 question + 2 spots · ¥7,500 brand fees</span></dt><dd>¥12,170</dd></div></dl>
+                <div><h3 id="scenario-title">Brand booking scenarios</h3><p>All three: <strong>600 pairs</strong> · ¥1,200 challenge fees + ¥1,135 slow-stock service fees. Only brand bookings change.</p></div>
+                <dl><div style="--revenue-share:26.75%"><dt>Pessimistic<span>No whole question · 1 product spot</span><span>Brand fees ¥1,500</span></dt><dd>¥3,835</dd></div><div class="monthly-base" style="--revenue-share:68.61%"><dt>Base case<span>1 whole question · 1 spot in each other question</span><span>Brand fees ¥7,500</span></dt><dd>¥9,835</dd></div><div style="--revenue-share:100.00%"><dt>Optimistic<span>2 whole questions · 2 spots in the remaining question</span><span>Brand fees ¥12,000</span></dt><dd>¥14,335</dd></div></dl>
               </section>
             </div>
             <aside class="monthly-sources monthly-revenue-sources" id="revenue-sources" aria-labelledby="revenue-sources-title">
@@ -1109,35 +1112,92 @@
     </article>
   </section>
 
+  <section class="stage" id="revenue-pies" aria-labelledby="title-revenue-pies">
+    <article class="slide chapter revenue-pies" data-page="16">
+      <div class="chapter-content">
+        <header class="chapter-head enter">
+          <p class="eyebrow section-name"><span></span> Base-case revenue</p>
+          <h2 id="title-revenue-pies">Every ¥100 <em>of revenue.</em></h2>
+        </header>
+        <div class="pie-panels enter">
+          <section class="pie-card" aria-labelledby="pie-sources-heading">
+            <h3 id="pie-sources-heading">Where it comes from</h3>
+            <p class="pie-unit">Amounts and shares per ¥100 of revenue</p>
+            <div class="pie-card-body"><svg class="revenue-pie" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="sources-pie-title sources-pie-desc"><title id="sources-pie-title">Revenue sources</title><desc id="sources-pie-desc">Each pie represents ¥100 of revenue. Whole-question sponsorship: 45.8 percent; Two product spots: 30.5 percent; Challenge fees: 12.2 percent; Slow-stock service fees: 11.5 percent.</desc><path d="M 160 160 L 160.0000 20.0000 A 140 140 0 0 1 196.5178 295.1534 Z" fill="#94c1e8" stroke="#fdf8ee" stroke-width="3"><title>Whole-question sponsorship: ¥45.8 per ¥100, 45.8%</title></path><path d="M 160 160 L 196.5178 295.1534 A 140 140 0 0 1 20.4668 148.5773 Z" fill="#a1d8bd" stroke="#fdf8ee" stroke-width="3"><title>Two product spots: ¥30.5 per ¥100, 30.5%</title></path><path d="M 160 160 L 20.4668 148.5773 A 140 140 0 0 1 67.4163 54.9845 Z" fill="#295c84" stroke="#fdf8ee" stroke-width="3"><title>Challenge fees: ¥12.2 per ¥100, 12.2%</title></path><path d="M 160 160 L 67.4163 54.9845 A 140 140 0 0 1 160.0000 20.0000 Z" fill="#2a6151" stroke="#fdf8ee" stroke-width="3"><title>Slow-stock service fees: ¥11.5 per ¥100, 11.5%</title></path><text x="250.209" y="140.028" fill="#203747" text-anchor="middle" class="pie-slice-label"><tspan x="250.209" class="pie-slice-index">01</tspan><tspan x="250.209" dy="25">45.8%</tspan></text><text x="101.774" y="221.934" fill="#203747" text-anchor="middle" class="pie-slice-label"><tspan x="101.774" class="pie-slice-index">02</tspan><tspan x="101.774" dy="25">30.5%</tspan></text><text x="78.660" y="111.197" fill="#ffffff" text-anchor="middle" class="pie-slice-label"><tspan x="78.660" class="pie-slice-index">03</tspan><tspan x="78.660" dy="25">12.2%</tspan></text><text x="127.834" y="66.875" fill="#ffffff" text-anchor="middle" class="pie-slice-label"><tspan x="127.834" class="pie-slice-index">04</tspan><tspan x="127.834" dy="25">11.5%</tspan></text></svg><ol class="pie-legend"><li><div class="pie-item-title"><span class="pie-legend-index">01</span><span>Whole-question sponsorship</span></div><div class="pie-item-values"><strong>¥45.8</strong><span>45.8%</span></div></li><li><div class="pie-item-title"><span class="pie-legend-index">02</span><span>Two product spots</span></div><div class="pie-item-values"><strong>¥30.5</strong><span>30.5%</span></div></li><li><div class="pie-item-title"><span class="pie-legend-index">03</span><span>Challenge fees</span></div><div class="pie-item-values"><strong>¥12.2</strong><span>12.2%</span></div></li><li><div class="pie-item-title"><span class="pie-legend-index">04</span><span>Slow-stock service fees</span></div><div class="pie-item-values"><strong>¥11.5</strong><span>11.5%</span></div></li></ol></div>
+          </section>
+          <section class="pie-card" aria-labelledby="pie-allocation-heading">
+            <h3 id="pie-allocation-heading">Where it goes</h3>
+            <p class="pie-unit">Amounts and shares per ¥100 of revenue</p>
+            <div class="pie-card-body"><svg class="revenue-pie" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="allocation-pie-title allocation-pie-desc"><title id="allocation-pie-title">Revenue allocation</title><desc id="allocation-pie-desc">Each pie represents ¥100 of revenue. Two creator posts: 14.2 percent; Remaining: 85.8 percent.</desc><path d="M 160 160 L 160.0000 20.0000 A 140 140 0 0 1 268.9847 72.1232 Z" fill="#295c84" stroke="#fdf8ee" stroke-width="3"><title>Two creator posts: ¥14.2 per ¥100, 14.2%</title></path><path d="M 160 160 L 268.9847 72.1232 A 140 140 0 1 1 160.0000 20.0000 Z" fill="#a1d8bd" stroke="#fdf8ee" stroke-width="3"><title>Remaining: ¥85.8 per ¥100, 85.8%</title></path><text x="199.263" y="69.906" fill="#ffffff" text-anchor="middle" class="pie-slice-label"><tspan x="199.263" class="pie-slice-index">01</tspan><tspan x="199.263" dy="25">14.2%</tspan></text><text x="120.737" y="234.094" fill="#203747" text-anchor="middle" class="pie-slice-label"><tspan x="120.737" class="pie-slice-index">02</tspan><tspan x="120.737" dy="25">85.8%</tspan></text></svg><ol class="pie-legend"><li><div class="pie-item-title"><span class="pie-legend-index">01</span><span>Two creator posts</span></div><div class="pie-item-values"><strong>¥14.2</strong><span>14.2%</span></div></li><li><div class="pie-item-title"><span class="pie-legend-index">02</span><span>Remaining</span></div><div class="pie-item-values"><strong>¥85.8</strong><span>85.8%</span></div></li></ol></div>
+          </section>
+        </div>
+        <p class="pie-base-line enter">Base case · 600 pairs · <strong>¥9,835 revenue − ¥1,400 creators = ¥8,435 left</strong></p>
+      </div>
+    </article>
+  </section>
+
   <section class="stage" id="retailer" aria-labelledby="title-retailer">
-    <article class="slide chapter retailer-feedback" data-page="16">
+    <article class="slide chapter retailer-feedback" data-page="17">
       <div class="chapter-content">
         <header class="chapter-head enter">
           <p class="eyebrow section-name"><span></span> Retailer feedback</p>
           <h2 id="title-retailer">Open to a <em>small trial.</em></h2>
-          <p class="retailer-lead">A supermarket manager in Serbia reviewed our concept film and would consider a one- or two-day trial in the snack aisle.</p>
+          <p class="retailer-lead">We talked through the WeChoose proposal with a supermarket manager in Serbia. He would try it in his own store: one or two days in the snack aisle, or over a weekend, and look at participation and actual conversion.</p>
         </header>
         <div class="retailer-review enter">
           <section class="retailer-copy" aria-labelledby="retailer-priorities-heading">
-            <h3 id="retailer-priorities-heading">What we’d test in the aisle</h3>
+            <h3 id="retailer-priorities-heading">Confirm before the pilot</h3>
             <ul class="retailer-priorities">
-              <li><strong>Simpler steps</strong><span>Guide pairs from one start code to one code at checkout.</span></li>
-              <li><strong>Clear offer rules</strong><span>Show the bundle price, the fee and what the discount covers.</span></li>
-              <li><strong>Easy to find help</strong><span>Place signs at the shelf and give store staff a short guide.</span></li>
+              <li><strong>Equipment</strong><span>The gear is on site.</span></li>
+              <li><strong>Staff guidance</strong><span>Someone is there to guide pairs.</span></li>
+              <li><strong>Redemption</strong><span>The discount rules are clear at checkout.</span></li>
+              <li><strong>Aisle flow</strong><span>The setup leaves normal shopping open.</span></li>
             </ul>
+            <p class="retailer-follow">Before play, show the bundle price, the fee and what the discount covers.</p>
           </section>
           <figure class="retailer-evidence">
             <img src="assets/retailer-feedback-excerpt.png" width="749" height="350" alt="The manager’s WeChat reply considers a short trial, subject to staffing, equipment, redemption and store circulation.">
             <figcaption>Excerpt from the original reply</figcaption>
           </figure>
         </div>
-        <p class="retailer-measures enter"><strong>Trial measures</strong> Game starts, paid pairs, bundle purchases, code redemption and aisle flow.</p>
+        <p class="retailer-measures enter"><strong>After the trial</strong> Participation, purchase conversion, and whether shoppers can still pass.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="stage" id="signage" aria-labelledby="title-signage">
+    <article class="slide chapter in-store-signage" data-page="18">
+      <div class="chapter-content">
+        <header class="chapter-head enter">
+          <p class="eyebrow section-name"><span></span> Signage concepts</p>
+          <h2 id="title-signage">From first scan <em>to final roll.</em></h2>
+        </header>
+        <div class="signage-gallery enter">
+          <figure class="signage-photo">
+            <button class="signage-open" type="button" data-signage-open data-signage-title="Entrance sign" aria-label="Enlarge entrance sign" aria-haspopup="dialog" aria-controls="signage-viewer">
+              <img src="assets/signage/entrance.jpg" width="1024" height="1536" alt="A cream WeChoose entrance standee with two illustrated friends, the game invitation, ¥2 per pair and a starting QR code" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Entrance</figcaption>
+          </figure>
+          <figure class="signage-photo">
+            <button class="signage-open" type="button" data-signage-open data-signage-title="Shelf sign" aria-label="Enlarge shelf sign" aria-haspopup="dialog" aria-controls="signage-viewer">
+              <img src="assets/signage/shelf.jpg" width="1086" height="1448" alt="A cream and mint WeChoose sign fixed to a snack shelf, marking A · SNACKS with Play this aisle and a rightward arrow" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Shelf</figcaption>
+          </figure>
+          <figure class="signage-photo">
+            <button class="signage-open" type="button" data-signage-open data-signage-title="Dice rules sign" aria-label="Enlarge dice rules sign" aria-haspopup="dialog" aria-controls="signage-viewer">
+              <img src="assets/signage/dice.jpg" width="1024" height="1536" alt="The original WeChoose dice standee beside two large foam dice: Roll together, one roll each, total 7+ wins" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Dice rules</figcaption>
+          </figure>
+        </div>
       </div>
     </article>
   </section>
 
   <section class="stage" id="film" aria-labelledby="title-film">
-    <article class="slide chapter promotion-film" data-page="17">
+    <article class="slide chapter promotion-film" data-page="19">
       <div class="chapter-content">
         <header class="chapter-head promotion-head enter">
           <div>
@@ -1163,7 +1223,7 @@
   </section>
 
   <section class="stage" id="closing" aria-labelledby="title-closing">
-    <article class="slide closing" data-page="18">
+    <article class="slide closing" data-page="20">
       <div class="closing-frame">
         <div class="closing-copy enter">
           <img class="closing-logo" src="assets/wechoose-final.png" width="2208" height="382" alt="WeChoose">
@@ -1179,9 +1239,17 @@
   </section>
 </main>
 
+<dialog class="signage-viewer" id="signage-viewer" aria-labelledby="signage-viewer-title">
+  <div class="signage-viewer-head">
+    <h2 id="signage-viewer-title">Signage</h2>
+    <button type="button" class="signage-close" aria-label="Close enlarged sign">Close</button>
+  </div>
+  <img class="signage-full-image" alt="">
+</dialog>
+
 <footer class="pager" aria-label="Slide controls">
   <button id="previous" type="button" aria-label="Previous slide" title="Previous slide">←</button>
-  <output id="counter" aria-live="polite">1 / 18</output>
+  <output id="counter" aria-live="polite">1 / 20</output>
   <button id="next" type="button" aria-label="Next slide" title="Next slide">→</button>
 </footer>
 </body>

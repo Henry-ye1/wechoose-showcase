@@ -133,6 +133,7 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
 .retailer-priorities li::marker { color: var(--green-ink); }
 .retailer-priorities strong { color: var(--ink); font-weight: var(--weight-emphasis); }
 .retailer-priorities span { display: block; }
+.retailer-follow { margin: .7cqw 0 0; color: var(--body); font-size: 1.45cqw; line-height: 1.4; font-weight: var(--weight-body); }
 .retailer-evidence { padding: 1.05cqw; border: 1px solid var(--rule); border-radius: 1.65cqw; background: #fff; }
 .retailer-evidence img { width: 100%; height: auto; border-radius: .95cqw; }
 .retailer-evidence figcaption { margin: .65cqw .25cqw .15cqw; color: var(--body); font-size: 1.08cqw; font-weight: var(--weight-body); }
@@ -1190,6 +1191,7 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
   .retailer-copy h3 { margin-top: 3.2cqw; font-size: max(17px, 4.7cqw); }
   .retailer-priorities { margin-top: 1cqw; padding-left: 5cqw; font-size: max(13px, 3.9cqw); }
   .retailer-priorities li { padding-block: 1.1cqw; }
+  .retailer-follow { margin-top: 2.2cqw; font-size: max(13px, 3.6cqw); }
   .retailer-evidence { padding: 2.4cqw; border-radius: 3.9cqw; }
   .retailer-evidence img { border-radius: 2.5cqw; }
   .retailer-evidence figcaption { margin-top: 1.7cqw; font-size: max(11px, 3.2cqw); }
@@ -1586,4 +1588,78 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
   .monthly-sources { padding-top: .35cqw; }
   .monthly-source-grid { gap: .8cqw; margin-top: .24cqw; }
   .monthly-note { margin-top: .42cqw; padding-top: .39cqw; }
+}
+
+
+/* Two solid revenue pies, drawn as inline SVG for screen and print. */
+.revenue-pies .chapter-content { padding-block: 3.3cqw; gap: 1.75cqw; }
+.pie-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8cqw; }
+.pie-card { min-width: 0; padding: 1.6cqw 1.45cqw; border: 1px solid var(--rule); border-radius: 1.6cqw; }
+.pie-card h3 { font-size: max(19px, 1.95cqw); line-height: 1.2; font-weight: var(--weight-display); }
+.pie-unit { margin-top: .42cqw; color: var(--body); font-size: max(13px, 1.09cqw); font-weight: var(--weight-body); }
+.pie-card-body { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: .7cqw; margin-top: .8cqw; }
+.revenue-pie { display: block; width: 100%; height: auto; overflow: visible; }
+.pie-slice-label { font-family: Nunito, sans-serif; font-size: 22px; font-weight: 850; }
+.pie-slice-index { font-size: 18px; font-weight: 700; }
+.pie-legend { display: grid; gap: 1.08cqw; list-style: none; margin: 0; padding: 0; }
+.pie-item-title { display: flex; gap: .48cqw; align-items: baseline; font-size: max(14px, 1.24cqw); line-height: 1.18; font-weight: var(--weight-emphasis); }
+.pie-legend-index { flex: none; color: var(--body); font-size: max(12px, 1.02cqw); font-variant-numeric: tabular-nums; }
+.pie-item-values { display: flex; align-items: baseline; gap: .7cqw; margin-top: .18cqw; padding-left: 1.65cqw; font-variant-numeric: tabular-nums; }
+.pie-item-values strong { font-size: max(18px, 1.72cqw); color: var(--blue-ink); font-weight: var(--weight-display); }
+.pie-item-values > span { font-size: max(14px, 1.2cqw); color: var(--body); font-weight: var(--weight-body); }
+.pie-base-line { padding-top: 1.1cqw; border-top: 1px solid var(--rule); font-size: max(14px, 1.4cqw); line-height: 1.35; color: var(--body); font-weight: var(--weight-body); }
+.pie-base-line strong { color: var(--green-ink); font-weight: var(--weight-emphasis); }
+@media screen and (max-width: 760px) {
+  .revenue-pies .chapter-content { padding: 7cqw 4cqw; gap: 5cqw; }
+  .pie-panels { gap: 2.8cqw; }
+  .pie-card { padding: 3cqw 2.5cqw; border-radius: 3cqw; }
+  .pie-card h3 { min-height: 2.5em; font-size: 17px; }
+  .pie-unit { font-size: 12px; line-height: 1.25; margin-top: 1.5cqw; min-height: 2.5em; }
+  .pie-card-body { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 4cqw; margin-top: 2cqw; }
+  .pie-legend { align-self: start; gap: 4cqw; }
+  .pie-item-title { font-size: 14px; gap: 1cqw; }
+  .pie-legend-index { font-size: 11px; }
+  .pie-item-values { padding-left: 0; gap: 2cqw; margin-top: 1cqw; flex-wrap: wrap; }
+  .pie-item-values strong { font-size: 18px; }
+  .pie-item-values > span { font-size: 13px; }
+  .pie-base-line { font-size: 14px; padding-top: 3cqw; }
+}
+@media print {
+  .revenue-pies .pie-panels { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .revenue-pies .revenue-pie { display: block !important; visibility: visible !important; }
+  .revenue-pies { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+
+/* The three selected physical-signage concepts, with full-image inspection. */
+.in-store-signage .chapter-content { padding-block: 3.2cqw; gap: 1.7cqw; }
+.in-store-signage h2 { font-size: 4.65cqw; }
+.signage-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.2cqw; align-items: start; }
+.signage-photo { min-width: 0; text-align: center; }
+.signage-open { display: grid; place-items: center; width: 100%; height: 32.8cqw; padding: 0; border: 0; border-radius: 1.4cqw; background: transparent; cursor: zoom-in; }
+.signage-open img { display: block; width: auto; height: 32.8cqw; min-height: 0; max-width: 100%; object-fit: contain; border-radius: 1.3cqw; }
+.signage-open:hover img { filter: brightness(.97); }
+.signage-photo figcaption { margin-top: .9cqw; font-size: max(17px, 1.65cqw); line-height: 1.25; font-weight: var(--weight-emphasis); }
+.signage-viewer-open { overflow: hidden; }
+.signage-viewer { width: min(94vw, 1200px); height: calc(100svh - 32px); max-width: none; max-height: none; padding: 16px 20px 20px; margin: auto; border: 1px solid var(--rule); border-radius: 20px; background: var(--paper); color: var(--ink); }
+.signage-viewer[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 14px; }
+.signage-viewer::backdrop { background: #203747d9; }
+.signage-viewer-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.signage-viewer-head h2 { font-size: 22px; line-height: 1.2; font-weight: var(--weight-emphasis); }
+.signage-close { flex: none; min-width: 70px; min-height: 44px; padding: 8px 16px; border: 1px solid #a9bfd0; border-radius: 22px; background: var(--sky-light); color: var(--blue-ink); font-weight: var(--weight-emphasis); cursor: pointer; }
+.signage-full-image { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+@media screen and (max-width: 760px) {
+  .in-store-signage .chapter-content { padding: 7cqw; gap: 6cqw; }
+  .in-store-signage h2 { font-size: 9cqw; }
+  .signage-gallery { grid-template-columns: minmax(0, 1fr); gap: 7cqw; }
+  .signage-open { height: auto; max-height: none; border-radius: 3cqw; }
+  .signage-open img { width: 100%; height: auto; border-radius: 3cqw; }
+  .signage-photo figcaption { font-size: 21px; margin-top: 3cqw; }
+  .signage-viewer { width: calc(100vw - 20px); height: calc(100svh - 20px); padding: 12px; border-radius: 16px; }
+  .signage-viewer-head h2 { font-size: 19px; }
+}
+@media print {
+  .signage-viewer { display: none !important; }
+  .in-store-signage .signage-gallery { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .in-store-signage .signage-open { height: 32.8cqw; cursor: default; }
+  .in-store-signage .signage-open img { display: block !important; visibility: visible !important; }
 }
