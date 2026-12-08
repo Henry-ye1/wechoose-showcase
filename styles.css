@@ -154,6 +154,16 @@ h1 { font-size: 7.2cqw; margin-left: -.25cqw; text-wrap: nowrap; }
 .retailer-feedback .retailer-evidence img + img { margin-top: .4cqw; }
 .retailer-feedback .retailer-evidence figcaption { margin-top: .35cqw; font-size: .98cqw; }
 .retailer-feedback .retailer-measures { margin-top: 0; }
+@media screen {
+  body.retailer-focus .controls { display: none; }
+  body.retailer-focus #retailer {
+    padding: 14px 18px calc(var(--footer) + 8px);
+  }
+  body.retailer-focus #retailer .slide {
+    width: min(calc(100vw - 36px), calc((100svh - var(--footer) - 22px) * 16 / 9));
+    max-width: none;
+  }
+}
 .takeaway { display: flex; align-items: baseline; gap: .9cqw; font-size: 1.47cqw; line-height: 1.45; margin-top: 1.65cqw; font-weight: var(--weight-body); }
 .takeaway strong { color: var(--green-ink); font-weight: var(--weight-emphasis); }
 

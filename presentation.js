@@ -255,6 +255,7 @@
     });
     if (winner === index) return;
     index = winner;
+    document.body.classList.toggle('retailer-focus', stages[index]?.id === 'retailer');
     stages.forEach((stage, i) => stage.classList.toggle('is-active', i === index));
     links.forEach((link, i) => {
       if (i === index) link.setAttribute('aria-current', 'page');
